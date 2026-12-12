@@ -1,0 +1,23 @@
+{
+  "nombre": "Prospe",
+  "concepto": "Restaurante y Bar de cocina honesta, producto de temporada, kilómetro cero, vinos naturales y sin ultraprocesados.",
+  "ubicacion": {
+    "direccion": "Calle Prosperidad, 12, 28002 Madrid",
+    "metro_cercano": "Prosperidad (Línea 4)",
+    "barrio": "Prosperidad"
+  },
+  "horarios": {
+    "lunes_a_viernes": "10:00 - 00:00",
+    "sabado_y_domingo": "11:00 - 01:00",
+    "cocina": "Servicio continuo durante el horario de apertura"
+  },
+  "contacto": {
+    "email": "prospe.madrid@gmail.com",
+    "telefono": "+34 912 345 678"
+  },
+  "politicas_y_servicios": {
+    "aforo_maximo_reservas": 10,
+    "admite_mascotas": "Sí, perros bienvenidos en terraza y zona de bar.",
+    "opciones_dieteticas": "Platos veganos, vegetarianos y adaptables sin gluten bajo petición."
+  }
+}
